@@ -13,8 +13,6 @@ Localized support for areas like **New Mandi**, **Civil Lines**, and **Gandhi Co
 
 </div>
 
----
-
 ## 🌟 Key Features
 
 ### 1. 🤖 AI Consultation & Matching Engine
@@ -38,8 +36,6 @@ Localized support for areas like **New Mandi**, **Civil Lines**, and **Gandhi Co
 - **Aesthetic Typography** — Styled with high-legibility display interfaces.
 - **Micro-interactions** — Enhanced card transitions featuring a smooth scale-up animation and elevated shadow depth on hover.
 
----
-
 ## 🛠️ Technology Stack
 
 | Layer | Technology |
@@ -48,8 +44,6 @@ Localized support for areas like **New Mandi**, **Civil Lines**, and **Gandhi Co
 | **Backend** | Express.js with CJS bundling |
 | **AI Integration** | Google Gemini API (server-side secure proxy) |
 | **Build Tool** | Vite + esbuild |
-
----
 
 ## 🚀 Getting Started
 
@@ -96,16 +90,6 @@ npm run build
 npm start
 ```
 
----
-
-## 💅 Styling & Visual Details
-
-- **Typography** — Clean sans-serif and monospace pairings designed to convey a tech-forward yet editorial beauty vibe.
-- **Themes** — Complete CSS-driven dark and light interfaces adapting automatically to user preferences.
-- **Animations** — Staggered cards, smooth fades, and interactive layout elements optimized for smooth **60fps** performance on mobile and desktop screens alike.
-
----
-
 ## 📁 Project Structure
 
 ```
@@ -125,10 +109,8 @@ beauty-salon/
 └── package.json
 ```
 
----
-
 <div align="center">
 
-Made with ❤️ for **Muzaffarnagar** &nbsp;|&nbsp; Powered by **Google Gemini AI**
+Made with ❤️ for **Muzaffarnagar**
 
 </div>
