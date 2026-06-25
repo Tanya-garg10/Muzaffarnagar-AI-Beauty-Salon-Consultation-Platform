@@ -1,0 +1,6 @@
+{
+  "name": "Muzaffarnagar Beauty Hub",
+  "description": "An AI-powered Beauty Salon Marketplace for Muzaffarnagar, UP, India. Find top-rated salons, get personalized AI recommendations, consult the beauty AI chatbot, and manage salon bookings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
